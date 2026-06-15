@@ -1,0 +1,22 @@
+features:
+  hub_ui:
+    public: true
+    global_enabled: true
+    rollout_percentage: 100
+  biometric_unlock:
+    public: true
+    global_enabled: false
+    rollout_percentage: 0
+  habit_feature:
+    public: true
+    global_enabled: false
+    rollout_percentage: 0
+  reorder_navigation_tabs:
+    public: true
+    global_enabled: false
+    rollout_percentage: 0
+  new-notifications:
+    public: false
+    global_enabled: false
+    rollout_percentage: 0
+    min_app_version_code: 1400056

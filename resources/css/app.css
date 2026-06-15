@@ -1,0 +1,72 @@
+@import '@fontsource-variable/dm-sans';
+@import '@fontsource-variable/cinzel';
+
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.vue';
+
+@theme static {
+    --color-gold-50: #faf6ea;
+    --color-gold-100: #f4ecd2;
+    --color-gold-200: #e9d8a4;
+    --color-gold-300: #ddc176;
+    --color-gold-400: #d3b258;
+    --color-gold-500: #c9a84c;
+    --color-gold-600: #b08f3a;
+    --color-gold-700: #8d6f2f;
+    --color-gold-800: #71582b;
+    --color-gold-900: #5c4827;
+    --color-gold-950: #352713;
+
+    --color-ember-50: #fbf2f1;
+    --color-ember-100: #f6e1df;
+    --color-ember-200: #eec6c3;
+    --color-ember-300: #e2a29d;
+    --color-ember-400: #d97e77;
+    --color-ember-500: #c25a52;
+    --color-ember-600: #a84741;
+    --color-ember-700: #883a36;
+    --color-ember-800: #6e322f;
+    --color-ember-900: #5b2c2a;
+    --color-ember-950: #311413;
+
+    --font-sans: 'DM Sans Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Cinzel Variable', ui-serif, Georgia, serif;
+}
+
+/* Dark-fantasy theme — the site is dark-only, so both selectors pin the same tokens. */
+:root,
+.dark {
+    --ui-bg: #0d0f14;
+    --ui-bg-muted: #10131b;
+    --ui-bg-elevated: #161a24;
+    --ui-bg-accented: #1d2330;
+    --ui-bg-inverted: #ece7da;
+
+    --ui-text-dimmed: #5c616e;
+    --ui-text-muted: #818694;
+    --ui-text-toned: #a8acb8;
+    --ui-text: #c8cad2;
+    --ui-text-highlighted: #ece7da;
+    --ui-text-inverted: #0d0f14;
+
+    --ui-border: #1a1f2b;
+    --ui-border-muted: #171b26;
+    --ui-border-accented: #2a3145;
+    --ui-border-inverted: #ece7da;
+
+    --ui-primary: var(--ui-color-primary-500);
+    --ui-error: var(--ui-color-error-400);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
